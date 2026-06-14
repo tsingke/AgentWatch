@@ -1,0 +1,22 @@
+# 依赖
+node_modules/
+
+# Xcode
+ios/**/*.xcworkspace/xcuserdata/
+ios/**/*.xcodeproj/xcuserdata/
+ios/**/DerivedData/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# 构建产物
+ios/**/build/
+ios/**/*.app
+
+# 日志
+*.log
+
+# 媒体
+*.png
+*.jpg
